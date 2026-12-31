@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf5e9">
+  <meta name="description" content="Linna Repostería, postres caseros en Mazatlán, Sinaloa. Conoce nuestra carta de cheesecakes, panqués, chocoflan y flan napolitano.">
+  <meta property="og:title" content="Linna Repostería | Postres caseros">
+  <meta property="og:description" content="Cheesecakes, panqués y postres hechos en casa en Mazatlán, Sinaloa.">
+  <meta property="og:type" content="website">
+  <title>Linna Repostería · Postres caseros en Mazatlán</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#menu">Ir al menú</a>
+  <div class="top-note">Repostería casera en Mazatlán, Sinaloa <span aria-hidden="true">✦</span> Pedidos sujetos a disponibilidad</div>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#inicio" aria-label="Linna Repostería, inicio">
+        <span class="brand-word">LINNA<span class="brand-dot">.</span></span>
+        <span class="brand-subtitle">REPOSTERÍA</span>
+      </a>
+      <button id="menu-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menú <span aria-hidden="true">☰</span></button>
+      <nav class="navigation" id="navigation" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a><a href="#menu">Menú</a><a href="#nosotros">Nuestra esencia</a><a href="#contacto">Contacto</a>
+      </nav>
+      <button type="button" class="bag-button" data-open-selection aria-haspopup="dialog" aria-label="Mi selección, 0 productos"><span aria-hidden="true">♡</span><span class="bag-label">Mi selección</span><span class="bag-count" id="bag-count" aria-label="0 productos">0</span></button>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">POSTRES CASEROS · HECHOS CON CARIÑO</p>
+        <h1 id="hero-title">El dulce gusto de <em>compartir.</em></h1>
+        <p class="hero-description">Cheesecakes, panqués y postres hechos en casa. Sabores sencillos y especiales para disfrutar en familia o con quien más quieres.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#menu">Descubrir nuestro menú <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://www.instagram.com/linna_reposteria/" target="_blank" rel="noopener noreferrer">Conócenos en Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-footnote"><span class="little-line"></span> De nuestra cocina a tu mesa.</div>
+      </div>
+      <figure class="hero-figure">
+        <div class="hero-photo-frame">
+          <img src="assets/fotos/berry-much-portada.webp" alt="Cheesecake casero de Linna con frutos rojos y una base dorada" width="1280" height="960" fetchpriority="high">
+        </div>
+        <figcaption class="hero-caption">
+          <div><span class="eyebrow">DE NUESTRA CARTA</span><h2>Cheesecake Berry Much</h2></div>
+          <div class="hero-caption-price"><strong>$850</strong><small>MXN · 8–10 personas</small></div>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="signature-section" aria-labelledby="signature-heading">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">HECHOS EN CASA</p><h2 id="signature-heading">Una pequeña <em>tentación.</em></h2></div>
+          <p>Conoce algunos de los cheesecakes de nuestra carta, fotografiados en nuestra propia cocina y en momentos reales.</p>
+        </div>
+        <div class="featured-grid">
+          <article class="featured-card">
+            <img src="assets/fotos/durazno.webp" alt="Cheesecake con duraznos en forma de flor" width="720" height="1280" loading="lazy">
+            <div class="featured-info"><div><h3>Linna’s Cheesecake</h3><p>Durazno · 8–10 personas</p><strong>$600 MXN</strong></div><button class="round-add" type="button" data-add="durazno" aria-label="Agregar Linna’s Cheesecake de durazno a mi selección">+</button></div>
+          </article>
+          <article class="featured-card">
+            <img src="assets/fotos/frutos-rojos.webp" alt="Cheesecake cubierto de frutos rojos y rosetones blancos" width="1277" height="1280" loading="lazy">
+            <div class="featured-info"><div><h3>Cheesecake de frutos rojos</h3><p>8–10 personas</p><strong>$600 MXN</strong></div><button class="round-add" type="button" data-add="frutos" aria-label="Agregar cheesecake de frutos rojos a mi selección">+</button></div>
+          </article>
+          <article class="featured-card">
+            <img src="assets/fotos/berry-much.webp" alt="Cheesecake Berry Much con frambuesas, arándanos y moras" width="1280" height="720" loading="lazy">
+            <div class="featured-info"><div><h3>Cheesecake Berry Much</h3><p>8–10 personas</p><strong>$850 MXN</strong></div><button class="round-add" type="button" data-add="berry" aria-label="Agregar cheesecake Berry Much a mi selección">+</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="menu" class="menu-section wrap" aria-labelledby="menu-heading">
+      <div class="section-heading menu-title">
+        <div><p class="eyebrow">LA CARTA DE LINNA</p><h2 id="menu-heading">Nuestro <em>menú.</em></h2></div>
+        <p>Elige lo que más se te antoje y arma tu selección para consultar disponibilidad por WhatsApp.</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filtrar menú">
+        <button class="filter active" type="button" data-filter="todos" aria-pressed="true">Todo el menú</button>
+        <button class="filter" type="button" data-filter="pastel" aria-pressed="false">Cheesecakes</button>
+        <button class="filter" type="button" data-filter="panque" aria-pressed="false">Panqués</button>
+        <button class="filter" type="button" data-filter="postre" aria-pressed="false">Postres</button>
+      </div>
+      <div class="menu-grid" id="menu-grid">
+        <!-- Los productos se leen del catálogo editable en script.js -->
+      </div>
+      <noscript><div class="menu-fallback"><h3>Cheesecakes (8–10 personas)</h3><p>Linna’s Cheesecake (Durazno) — $600 · Cheesecake de frutos rojos — $600 · Cheesecake de fresa — $600 · Cheesecake Berry Much — $850</p><h3>Panqué de la casa</h3><p>Zanahoria — $120 · Plátano — $120 · Marmoleado — $120</p><h3>Postres (8–10 personas)</h3><p>Chocoflan — $350 · Flan napolitano — $250</p><p>Precios en MXN.</p></div></noscript>
+      <div class="menu-note"><p>Precios en pesos mexicanos (MXN). La carta incluye las variedades disponibles; no realizamos pasteles temáticos ni diseños personalizados.</p><button type="button" class="button primary" data-open-selection>Ver mi selección <span aria-hidden="true">↗</span></button></div>
+    </section>
+    <section id="nosotros" class="essence-section" aria-labelledby="essence-heading">
+      <div class="wrap essence-grid">
+        <div class="essence-photos">
+          <img src="assets/fotos/rebanada-frutos.webp" alt="Detalle de una rebanada de cheesecake con frutos rojos" width="960" height="1280" loading="lazy">
+          <img src="assets/fotos/caramelo.webp" alt="Postre casero de caramelo con rosetones de crema" width="960" height="1280" loading="lazy">
+        </div>
+        <div class="essence-copy">
+          <p class="eyebrow">NUESTRA ESENCIA</p><h2 id="essence-heading">Lo bonito de lo <em>casero.</em></h2>
+          <p>En Linna creemos que no hace falta una gran ocasión para disfrutar un buen postre. Preparamos recetas caseras con cuidado y amor por los detalles, pensando en esos momentos de sobremesa que se convierten en recuerdos.</p>
+          <p>Nuestra especialidad son los cheesecakes, panqués y postres de nuestra carta: sencillos, de calidad y hechos para compartir.</p>
+          <a class="text-link" href="https://www.instagram.com/linna_reposteria/" target="_blank" rel="noopener noreferrer">Descubre más de Linna en Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+    <section id="contacto" class="contact-section wrap" aria-labelledby="contact-heading">
+      <div class="contact-banner">
+        <div><p class="eyebrow">MAZATLÁN, SINALOA</p><h2 id="contact-heading">¿Se te antojó <em>algo dulce?</em></h2><p>Escríbenos para consultar disponibilidad, fecha y la forma de entrega de tu pedido.</p></div>
+        <div class="contact-actions">
+          <a class="button light" href="https://wa.me/526692549565?text=Hola%20Linna%2C%20me%20gustar%C3%ADa%20consultar%20su%20men%C3%BA." target="_blank" rel="noopener noreferrer">Escribir por WhatsApp <span aria-hidden="true">↗</span></a>
+          <a class="button outline-light" href="https://www.instagram.com/linna_reposteria/" target="_blank" rel="noopener noreferrer">@linna_reposteria <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="faq" aria-label="Preguntas frecuentes">
+        <h3>Antes de pedir</h3>
+        <details><summary>¿Cómo hago un pedido?</summary><p>Elige los productos de nuestra carta, agrégalos a tu selección y envíanos la consulta por WhatsApp. Linna confirmará contigo la disponibilidad y los detalles.</p></details>
+        <details><summary>¿Para cuántas personas son los postres?</summary><p>Los cheesecakes, el chocoflan y el flan napolitano tienen porciones para 8 a 10 personas, según el menú.</p></details>
+        <details><summary>¿Realizan pasteles personalizados?</summary><p>No trabajamos con pasteles temáticos o decoraciones personalizadas. Nos enfocamos en las variedades de nuestra carta.</p></details>
+        <details><summary>¿Cómo se entrega mi pedido?</summary><p>La modalidad, lugar y fecha de entrega se acuerdan con Linna a través de WhatsApp.</p></details>
+        <details><summary>¿Tienen información de ingredientes y alérgenos?</summary><p>Si tienes alguna alergia o restricción alimentaria, consulta los ingredientes y las condiciones de preparación directamente con Linna antes de pedir.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#inicio" aria-label="Linna Repostería, volver al inicio"><span class="brand-word">LINNA<span class="brand-dot">.</span></span><span class="brand-subtitle">REPOSTERÍA</span></a>
+      <p>Postres caseros · Mazatlán, Sinaloa</p>
+      <div class="footer-links"><a href="https://www.instagram.com/linna_reposteria/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://wa.me/526692549565" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+      <small>© <span id="year">2026</span> Linna Repostería.</small>
+    </div>
+  </footer>
+  <dialog id="selection-dialog" aria-labelledby="selection-title">
+    <div class="drawer">
+      <div class="drawer-heading"><div><p class="eyebrow">TU CONSULTA</p><h2 id="selection-title">Mi selección</h2></div><button id="close-selection" class="icon-button" type="button" aria-label="Cerrar selección">×</button></div>
+      <div id="selection-items" class="selection-items"></div>
+      <div class="drawer-bottom">
+        <div class="total-row"><span>Subtotal estimado</span><strong id="selection-total">$0 MXN</strong></div>
+        <label for="requested-date">Fecha deseada (opcional)</label><input type="date" id="requested-date">
+        <label for="order-note">Comentarios (opcional)</label><textarea id="order-note" rows="2" placeholder="Ej. ¿Tienen disponibilidad para esa fecha?" maxlength="300"></textarea>
+        <p class="drawer-note">No es un pedido confirmado ni se realiza ningún pago. Confirma disponibilidad y entrega con Linna.</p>
+        <button class="button primary full" id="send-selection" type="button" disabled>Consultar por WhatsApp <span aria-hidden="true">↗</span></button>
+        <button class="button secondary full" id="copy-selection" type="button" disabled>Copiar mi consulta</button>
+        <p id="copy-status" role="status" class="status"></p>
+      </div>
+    </div>
+  </dialog>
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+</body>
+</html>
